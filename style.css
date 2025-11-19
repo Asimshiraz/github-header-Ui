@@ -1,0 +1,188 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #F6F8FA;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+
+}
+
+
+
+.header-menu {
+    border: 1px solid #cbcfd3;
+    padding: 10px;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+
+.header-menu:hover {
+    background-color: #3a383813;
+}
+
+.github-logo {
+    height: 50px;
+}
+
+.github-logo:hover {
+    opacity: 0.7;
+}
+
+.head {
+    font-size: 17px;
+    font-family: sans-serif;
+    font-weight: 100;
+    padding-right: 29%;
+
+}
+
+.srh-input {
+    background: url("https://cdn-icons-png.flaticon.com/128/3031/3031293.png") no-repeat 10px center;
+    background-size: 15px;
+    text-align: center;
+    padding: 7px 70px 7px 7px;
+    height: 35px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 290px;
+    font-size: 16px;
+}
+
+.copildown {
+    display: flex;
+    gap: 0px;
+    opacity: 0.6;
+}
+
+.copilot {
+    height: 18px;
+    ;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 0px;
+    border-top-right-radius: 0px;
+    margin-left: 10px;
+
+}
+
+.copilot:hover {
+    background-color: #3a383813;
+}
+
+.down-arrow {
+    height: 14px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 0px;
+    border-top-left-radius: 0px;
+}
+
+.down-arrow:hover {
+    background-color: #3a383813;
+}
+
+.create-new {
+    height: 18px;
+    padding-right: 4px;
+}
+
+.down-arrow2 {
+    height: 13px;
+}
+
+.plusdown {
+    border: 1px solid #ccc;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.plusdown:hover {
+    background-color: #3a383813;
+}
+
+.issue {
+    border: 1px solid #ccc;
+    padding: 7px;
+    border-radius: 6px;
+}
+
+.issue:hover {
+    background-color: #3a383813;
+}
+
+.pull-icon {
+    border: 1px solid #ccc;
+    padding: 7px;
+    border-radius: 6px;
+}
+
+.pull-icon:hover {
+    background-color: #3a383813;
+}
+
+.notify {
+    border: 1px solid #ccc;
+    padding: 7px;
+    border-radius: 6px;
+}
+
+.notify:hover {
+    background-color: #3a383813;
+}
+
+.profile-img {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
+
+@media screen and (max-width:430px) {
+    header {
+        gap: 4px;
+    }
+
+    .pull-icon {
+        display: none;
+    }
+
+    .issue {
+        display: none;
+    }
+
+    .plusdown {
+        display: none;
+    }
+
+    .copildown {
+        display: none;
+    }
+
+    .srh-input {
+        font-size: 0;
+        width: 0px;
+        padding: 17px;
+    }
+
+    .profile-img {
+        padding-right: 5px;
+    }
+
+}
